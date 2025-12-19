@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "project-defi",
+      "description": "Abstract visualization of decentralized finance liquidity pools",
+      "imageUrl": "https://images.unsplash.com/photo-1749631934602-13b05524e688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMGNyeXB0b3xlbnwwfHx8fDE3NjYwODg4NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract crypto"
+    },
+    {
+      "id": "project-gaming",
+      "description": "Futuristic interface for a Web3 gaming hub",
+      "imageUrl": "https://images.unsplash.com/photo-1689443111130-6e9c7dfd8f9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmdXR1cmlzdGljJTIwZ2FtaW5nfGVufDB8fHx8MTc2NjA4ODg3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic gaming"
+    },
+    {
+      "id": "project-ecommerce",
+      "description": "Minimalist product display for a premium e-commerce brand",
+      "imageUrl": "https://images.unsplash.com/photo-1483985988355-763728e1935b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBmYXNoaW9ufGVufDB8fHx8MTc2NTk5NDk3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury fashion"
+    }
+  ]
+}
